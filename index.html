@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Serenity Yoga Studio</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">Serenity Yoga Studio</div>
+      <div class="links">
+        <a href="#classes">Class</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+ <section
+  class="hero"
+  aria-label="Yoga studio welcome section"
+  style="
+    position:relative;
+    min-height:520px;
+    background-image:url('./yoga.png');
+    background-size:cover;
+    background-position:center;
+    display:flex;align-items:center;justify-content:center;
+  "
+>
+  <!-- Overlay for readability -->
+  <div
+    aria-hidden="true"
+    style="position:absolute;inset:0;background:rgba(0,0,0,.35);"
+  ></div>
+
+  <div class="inner container" style="position:relative;z-index:1;color:#fff;text-align:center;">
+    <h1 style="font-size:clamp(28px,6vw,48px);margin:10px 0 8px;">Find Your Inner Peace</h1>
+    <p style="max-width:780px;margin:0 auto 18px;opacity:.98;">
+      Welcome to Serenity Yoga Studio, where ancient wisdom meets modern wellness.
+      Join us on a journey of self-discovery, balance, and transformation.
+    </p>
+    <div class="btns" style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <button class="btn primary" aria-label="Join Serenity Yoga Studio">Join Us</button>
+      <button class="btn ghost" aria-label="View class schedule">View Schedule</button>
+    </div>
+  </div>
+</section>
+
+  <!-- Classes -->
+  <section id="classes" class="section" aria-labelledby="classes-heading">
+    <div class="container">
+      <h2 id="classes-heading">YOUR WELLNESS GOALS</h2>
+      <div class="grid-3">
+        <article class="card">
+          <img src="./woman1.png" alt="Hatha Yoga instructor" loading="lazy">
+          <div class="pad">
+            <h3>Hatha Yoga</h3>
+            <small>with Sarah Mitchell</small>
+            <p>
+              Perfect for beginners. Focus on basic poses and breathing techniques to build a strong foundation.<br/>
+              <em>Mon, Wed, Fri - 9:00 AM</em>
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./man.png" alt="Vinyasa Flow instructor" loading="lazy">
+          <div class="pad">
+            <h3>Vinyasa Flow</h3>
+            <small>with Maya Chen</small>
+            <p>
+              Dynamic sequences that connect breath with movement. Build strength and flexibility in flowing transitions.<br/>
+              <em>Tue, Thu - 6:00 PM</em>
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./mind.png" alt="Meditation and mindfulness imagery" loading="lazy">
+          <div class="pad">
+            <h3>Meditation &amp; Mindfulness</h3>
+            <small>with Group Classes</small>
+            <p>
+              Cultivate inner peace and mental clarity through guided meditation and breathwork practices.<br/>
+              <em>Saturday - 10:00 AM</em>
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about" aria-labelledby="about-heading">
+    <div class="container">
+      <h2 id="about-heading">About Serenity Yoga Studio</h2>
+      <div class="blurb">
+        <p>
+          Founded in 2018, Serenity Yoga Studio is a sanctuary for mind, body, and spirit. We believe yoga is for everyone, regardless of age, flexibility, or experience level.
+          Our mission is to provide a welcoming space where students can explore the transformative power of yoga, build community, and discover their inner strength. With certified instructors, state-of-the-art facilities, and a variety of class styles, we support each student's unique journey.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="section testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <h2 id="testimonials-heading">What Our Student Say</h2>
+      <p class="subtle">Join our community of wellness seekers who have found their practice with us</p>
+      <div class="cards">
+        <div class="tcard">
+          <p>"Serenity Yoga Studio has transformed my life. The instructors are incredibly knowledgeable and create such a welcoming atmosphere. I've found not just physical strength, but mental peace."</p>
+          <div class="name">Emily Rodriguez</div>
+          <div class="meta">6 months member</div>
+        </div>
+        <div class="tcard">
+          <p>"As someone new to yoga, I was nervous at first. But the beginner-friendly classes and supportive community made me feel right at home. I can't imagine my week without these sessions."</p>
+          <div class="name">James Thompson</div>
+          <div class="meta">1 year member</div>
+        </div>
+        <div class="tcard">
+          <p>"The meditation classes have been a game-changer for managing my stress. The studio itself is a sanctuary - calm, clean, and beautifully designed. Highly recommend!"</p>
+          <div class="name">Priya Patel</div>
+          <div class="meta">2 years member</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="section" aria-label="Call to action">
+    <div class="container cta">
+      <h3 class="big">Begin Your Journey Today</h3>
+      <p>Take the first step towards a healthier, more balanced life. Join our community and discover the transformative power of yoga.</p>
+      <button class="btn ghost" aria-label="Book your first class">Book Your First Class</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer" aria-labelledby="contact-heading">
+    <div class="container cols">
+      <div>
+        <h4 id="contact-heading">Serenity Yoga Studio</h4>
+        <p>A sanctuary for mind, body, and spirit.</p>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>123 Wellness Avenue,<br/>Peaceful City, PC 12345</li>
+          <li>(555) 123-4567</li>
+          <li><a href="mailto:hello@serenityyoga.com">hello@serenityyoga.com</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Studio Hours</h4>
+        <ul class="hours">
+          <li>Monday - Friday: 6:00 AM - 9:00 PM</li>
+          <li>Saturday: 8:00 AM - 6:00 PM</li>
+          <li>Sunday: 9:00 AM - 5:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container copy">© 2025 Serenity Yoga Studio. All rights reserved.</div>
+  </footer>
+</body>
+</html>
